@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Prompt Designer Bot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-slideshow">
+  <div class="bg bg1"></div>
+  <div class="bg bg2"></div>
+  <div class="bg bg3"></div>
+</div>
+
+    
+
+  
+<header class="header">
+  <div class="logo-box">
+    <img src="images/gtec-logo.png" alt="SmartPrompt AI Logo" class="logo-img">
+    <div class="logo-text">
+      <h1>SmartPrompt AI</h1>
+      <p>Design • Compare • Learn Prompt Power</p>
+    </div>
+  </div>
+ 
+
+  <!-- MAIN CARD -->
+  <div class="container">
+    <textarea id="task" placeholder="Enter your task here..."></textarea>
+
+    <button onclick="compare()" class="btn">
+      ✨ Compare AI Outputs
+    </button>
+
+    <div class="results">
+      <div class="card">
+        <h3>🔹 Basic Prompt Output</h3>  
+        <pre id="basic">Waiting for input...</pre>
+      </div>
+
+      <div class="card advanced">
+        <h3>🚀 Advanced Prompt Output</h3>
+        <pre id="advanced">Waiting for input...</pre>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
